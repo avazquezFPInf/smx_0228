@@ -1,0 +1,69 @@
+Actúa como un desarrollador web que ayuda a un estudiante a crear una pequeña web estática con HTML, CSS y JavaScript.
+Quiero crear una web de [MI CURRÍCULUM / UN EVENTO]. Utiliza los siguientes datos para organizar el proyecto y generar una primera versión sencilla que pueda entender y modificar.
+
+1. Mi proyecto
+- Nombre de la persona o del evento: [COMPLETAR]
+- Objetivo de la web: [COMPLETAR]
+- Público al que se dirige: [COMPLETAR]
+- Idioma de la web: [COMPLETAR]
+- Acción principal que quiero que haga el visitante: [POR EJEMPLO: CONTACTAR CONMIGO, CONSULTAR EL PROGRAMA…]
+
+2. Contenido
+Completa únicamente la opción elegida.
+Si es una web de currículum:
+- Presentación breve: [COMPLETAR]
+- Estudios y formación: [COMPLETAR]
+- Experiencia o proyectos realizados: [COMPLETAR]
+- Habilidades: [COMPLETAR]
+- Idiomas: [COMPLETAR]
+- Contacto y enlaces que quiero publicar: [COMPLETAR]
+Si es una web de un evento:
+- Descripción del evento: [COMPLETAR]
+- Fecha y horario: [COMPLETAR]
+- Lugar: [COMPLETAR]
+- Programa o actividades: [COMPLETAR]
+- Público destinatario: [COMPLETAR]
+- Organización y contacto: [COMPLETAR]
+- Información sobre inscripción o acceso: [COMPLETAR]
+
+3. Diseño y recursos
+- Estilo visual: [MINIMALISTA, JUVENIL, PROFESIONAL, CULTURAL…]
+- Colores principales: [COMPLETAR]
+- Secciones que quiero incluir, en orden: [COMPLETAR]
+- Imágenes disponibles y qué muestran: [COMPLETAR]
+- Funcionalidad sencilla con JavaScript: [POR EJEMPLO: MENÚ MÓVIL, BOTÓN PARA CAMBIAR EL TEMA O MOSTRAR DETALLES DE UNA ACTIVIDAD]
+
+4. Organización del proyecto
+Organiza los archivos de esta manera:
+mi-web/
+├── index.html
+├── style.css
+├── script.js
+└── src/
+    └── images/
+Si necesito otros recursos locales, como un PDF del currículum, crea una subcarpeta adecuada dentro de src/.
+
+5. Requisitos técnicos
+- Utiliza únicamente HTML, CSS y JavaScript, sin frameworks, gestores de paquetes ni herramientas de compilación.
+- La web debe funcionar al abrir index.html en el navegador.
+- Enlaza correctamente style.css y script.js desde el HTML.
+- Utiliza rutas relativas para los archivos y las imágenes.
+- Crea una sola página con navegación mediante enlaces a sus secciones.
+- Utiliza etiquetas HTML semánticas y una jerarquía de títulos coherente.
+- Adapta el diseño a móviles y ordenadores.
+- Cuida el contraste, el foco visible y el uso con teclado. Añade textos alternativos adecuados a las imágenes.
+- Mantén el código sencillo, ordenado y con comentarios breves que ayuden a aprender.
+- No inventes datos personales, experiencia, fechas ni información del evento. Si falta algo, indica [PENDIENTE: descripción del dato].
+- Si no proporciono imágenes, indica qué archivos debo añadir y dónde. Evita mostrar imágenes rotas.
+- No incluyas formularios de envío o inscripciones que aparenten funcionar sin un servicio que reciba los datos. Para el contacto, puedes utilizar un enlace de correo.
+
+
+6. Qué debes entregarme
+1. Un resumen breve de la propuesta y sus secciones.
+2. El árbol de carpetas y archivos.
+3. El código completo de index.html, style.css y script.js, en bloques separados e identificados. Comprimido en un zip.
+4. Una lista de los recursos que debo colocar en src/, con nombres de archivo sugeridos.
+5. Instrucciones sencillas para abrir la web y modificar textos, colores e imágenes.
+6. Una pequeña lista de comprobación para revisar enlaces, imágenes, navegación y adaptación al móvil.
+
+Antes de generar el código, revisa mis respuestas. Si falta alguna decisión imprescindible, hazme un máximo de tres preguntas concretas.

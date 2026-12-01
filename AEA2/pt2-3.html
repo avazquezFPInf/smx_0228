@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pt2.3 Publicación web | AEA 2</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <main>
+        <a class="back-link" href="index.html">← Volver a AEA 2</a>
+        <header class="page-header compact">
+            <p class="eyebrow">Pt2.3 · 4 horas · Equipos de tres</p>
+            <h1>De tu ordenador a una web pública</h1>
+            <p class="lead">Un dominio para el equipo, una carpeta y una web del evento para cada persona.</p>
+        </header>
+        
+        <section class="theory-block">
+            <div class="block-label">El proyecto</div>
+            <h2>Qué vamos a hacer</h2>
+            <p>En equipos de dos/tres personas utilizaréis una promoción para disponer de un dominio y un alojamiento. Cada miembro
+                publicará una web propia del evento en una carpeta individual y entregará su propio documento de
+                evidencias.</p>
+            <p><strong>Dotació.cat</strong> facilita proyectos educativos para webs en catalán; revisad las condiciones de la convocatoria y
+                preparad el contenido de vuestras webs en <strong>catalán</strong>. La Dotació ofrece dominio y alojamiento gratuitos
+                durante el primer año; revisad la duración y las condiciones de renovación antes de confirmar. <a
+                    href="https://domini.cat/es/docentes">Consulta Dotació.cat</a>.</p>
+            <div class="stack-list"><span>1. Elegir y validar</span><span>2. Registrar el dominio</span><span>3. Crear
+                    carpetas</span><span>4. Publicar y comprobar</span></div>
+        </section>
+        
+        <section class="theory-block">
+            <div class="block-label">Conceptos</div>
+            <h2>Dominio, alojamiento y servidor: ¿qué es cada cosa?</h2>
+            <p>Para que otra persona pueda visitar vuestra web hacen falta tres piezas que trabajan juntas. El
+                <strong>dominio</strong> es el nombre que utiliza el visitante; el <strong>alojamiento</strong> es
+                el servicio donde se guardan los archivos; y el <strong>servidor</strong> es el sistema que recibe
+                la petición y envía la web al navegador.</p>
+            <div class="comparison-grid">
+                <article>
+                    <h3>1. Dominio: el nombre</h3>
+                    <p>Es un nombre fácil de recordar, como <code>evento-ejemplo.cat</code>. La parte
+                        <code>.cat</code> es la extensión. Al escribir el dominio en el navegador, el sistema DNS mapea el nombre a una dirección IP y permite
+                        direccionar la petición al servidor correspondiente.</p>
+                    <p>El dominio identifica dónde buscar; registrar un nombre por sí solo no guarda ni crea una web.</p>
+                </article>
+                <article>
+                    <h3>2. Alojamiento: el servicio</h3>
+                    <p>El <strong>hosting</strong> es el servicio que proporciona espacio y recursos para guardar y publicar los archivos
+                        de una web. En <strong>Dinahosting</strong> accederéis a ese espacio mediante el panel y organizaréis una carpeta
+                        para cada miembro del equipo.</p>
+                    <p>En esas carpetas estarán, por ejemplo, <code>index.html</code>, los estilos y las imágenes.</p>
+                </article>
+                <article>
+                    <h3>3. Servidor: quien responde</h3>
+                    <p>Es un ordenador o sistema conectado a una red que ofrece servicios. Para publicar una web ejecuta
+                        software de servidor web, como Apache, que recibe las peticiones y devuelve archivos al navegador. La distribución es de carpetas y debemos alojar los archivos de la web en las carpetas correspondientes.</p>
+                </article>
+            </div>
+            <h3 style="margin-top:24px">¿Qué ocurre cuando alguien visita vuestra página?</h3>
+            <div class="concept-flow" aria-label="Recorrido desde el navegador hasta el alojamiento">
+                <div><strong>1. Navegador</strong><span>La persona escribe aliciafpinf.cat</span></div><b>→</b>
+                <div><strong>2. Dominio y DNS</strong><span>Se localiza el servidor asociado</span></div><b>→</b>
+                <div><strong>3. Servidor web</strong><span>Recibe la petición y busca los archivos en el alojamiento</span></div><b>→</b>
+                <div><strong>4. Respuesta</strong><span>Envía HTML, CSS e imágenes; el navegador muestra la web</span></div>
+            </div>
+            <p><strong>Ejemplo de la práctica:</strong> el equipo registra un dominio común; cada integrante crea
+                una carpeta en el alojamiento de Dinahosting y configura un subdominio que apunta a ella. Al visitar
+                ese subdominio, el servidor entrega la página de esa carpeta.</p>
+            <p>Podemos imaginar el dominio como la dirección de un edificio, el servidor como el edificio que presta
+                el servicio y el alojamiento como el espacio contratado dentro de él. Es una comparación para ayudar a
+                recordarlo: en realidad, la relación se configura mediante DNS y el servidor web.</p>
+            <p>En un <strong>alojamiento compartido</strong>, varios clientes utilizan recursos de un mismo servidor
+                administrado por el proveedor. Cada proyecto dispone de su espacio y configuración según el plan.</p>
+            <p>Drive y Nextcloud sirven principalmente para gestionar y compartir archivos; subir una página a ellos no
+                equivale por sí solo a publicarla como sitio web en este alojamiento.</p>
+        </section>
+        <section class="theory-block request-section">
+            <div class="block-label">Una dirección para cada persona</div>
+            <h2>Un dominio, tres carpetas</h2>
+            <p>El grupo comparte el dominio; cada estudiante tiene una carpeta con su propio <code>index.html</code>. El
+                nombre del dominio siguiente es solo un ejemplo: no lo registréis.</p>
+            <div class="document-spec">
+                <pre>www/                         raíz publicada del ejemplo
+├── alumna1/                 evento-ejemplo.cat/alumna1/
+│   ├── index.html
+│   ├── style.css
+│   └── img/
+├── alumno2/                 evento-ejemplo.cat/alumno2/
+│   └── index.html
+└── alumna3/                 evento-ejemplo.cat/alumna3/
+    └── index.html</pre>
+            </div>
+            <p><strong>index.html</strong> suele ser el archivo inicial que el servidor muestra al abrir una carpeta.
+                Conserva los nombres y rutas de los archivos tal como aparecen en tu código: en el servidor las
+                mayúsculas y minúsculas pueden importar.</p>
+            <p>Una <strong>subcarpeta</strong> se escribe después de una barra:
+                <code>evento-ejemplo.cat/alumna1/</code>. Un <strong>subdominio</strong> va antes del dominio:
+                <code>alumna1.evento-ejemplo.cat</code>, y necesita configuración adicional. En esta práctica cada
+                persona creará una subcarpeta y un subdominio asociado a ella.</p>
+            <p>Las carpetas organizan el trabajo, pero no garantizan privacidad ni impiden que otros miembros con acceso
+                al panel las modifiquen.</p>
+        </section>
+        <section class="exercise-block">
+            <div class="block-label">Paso 1 · En equipo</div>
+            <h2>Proponed y validad vuestro dominio</h2>
+            <p class="step-intro">Pensad tres nombres apropiados para los proyectos del grupo y comprobad si están
+                disponibles. No deben contener thosidocina ni sus variantes ni usar marcas ajenas.</p>
+            <ol>
+                <li>Presentad la propuesta elegida a la profesora.</li>
+                <li>Esperad su validación y el código de Dotació.cat.</li>
+                <li>Seguid las instrucciones facilitadas para activar un único dominio y alojamiento del grupo, seleccionad <strong>Hosting</strong>. Revisad
+                    importe y condiciones; si aparece un cobro o tenéis dudas, deteneos y consultad.</li>
+            </ol>
+            <p><strong>Evidencia individual:</strong> propuestas, dominio aprobado, integrantes y captura de
+                disponibilidad o activación sin código ni datos personales. Explica dominio y alojamiento.</p>
+        </section>
+        <section class="theory-block">
+            <div class="block-label">El panel de Dinahosting</div>
+            <h2>Cómo se publican los archivos</h2>
+            <p>En las capturas de referencia se ve <strong>Hosting → FTP → Explorador de ficheros</strong>. El
+                explorador permite crear carpetas y subir archivos desde el navegador. La carpeta <code>www</code>
+                aparece como raíz web en ese ejemplo; comprueba la raíz indicada en vuestro alojamiento.</p>
+            <p>La pantalla <strong>Dominios → Subdominios</strong> sirve para asociar un nombre adicional a una carpeta.
+                Es distinta del explorador: después de crear vuestra carpeta, cada persona asociará su subdominio a
+                ella.</p>
+            <p>FTP es una forma de transferir archivos al servidor; para esta práctica basta con el explorador web. Si
+                se usa un cliente externo, elegid la conexión cifrada que indique el proveedor y no publiquéis las
+                credenciales.</p>
+        </section>
+        
+        <section class="exercise-block">
+            <div class="block-label">Paso 2 · En equipo</div>
+            <h2>Preparad vuestro espacio</h2>
+            <p>Entrad al panel y abrid el explorador de ficheros. Localizad la raíz pública indicada en el alojamiento;
+                en el ejemplo es <code>www</code>. Cread dentro tres carpetas individuales distintas, una para cada uno de vosotros, en minúsculas y
+                sin espacios ni acentos.</p>
+            <p><strong>Evidencia individual:</strong> captura de las tres carpetas y del interior de la tuya; explica
+                qué es la raíz web. No modifiques archivos ajenos ni carpetas preexistentes.</p>
+        </section>
+        <section class="exercise-block">
+            <div class="block-label">Paso 3 · Individual</div>
+            <h2>Prepara y publica tu web del evento</h2>
+            <p>Reutiliza tu proyecto anterior si tienes archivos HTML, CSS e imágenes propios. Si hiciste un Google
+                Site, compartirlo o guardarlo en Drive no crea automáticamente esos archivos: prepara una versión
+                estática propia del evento.</p>
+                <p>En caso contrario, si quieres rehacer la web, crearte una propia, te dejo un prompt que puedes rellenar y tendrás un resultado pararecido al siguiente.<a href="https://www.aliciafpinf.cat">www.aliciafpinf.cat</a></p>
+            <div class="resource-links">
+        <a class="button" href="prompt.txt" target="_blank">Prompt para crear tu web</a>
+        <!-- <a class="button secondary" href="Pt2.2_Rubrica_de_evaluacion.docx">Rúbrica de evaluación</a> -->
+      </div>
+                <ol>
+                <li>Prepara <code>index.html</code>, CSS, al menos dos imágenes autorizadas con texto alternativo y
+                    enlaces funcionales.</li>
+                <li>En el explorador del hosting, abre tu carpeta individual y sube los archivos manteniendo su
+                    estructura.</li>
+                <li>Visita <code>https://dominio-del-grupo.cat/tu-carpeta/</code> en una ventana privada y comprueba
+                    contenido, estilos, imágenes y enlaces.</li>
+                <li>Haz un cambio visible, vuelve a subir el archivo modificado y comprueba el resultado. Si HTTPS aún
+                    no está disponible, anota la incidencia y consulta.</li>
+            </ol>
+            <p><strong>Evidencia individual:</strong> estructura local y del servidor, URL final, captura de la web y
+                del cambio; explica una incidencia y su solución o una comprobación realizada.</p>
+        </section>
+
+        <section class="theory-block">
+            <div class="block-label">Una dirección para cada web</div>
+            <h2>Subdominio para el hosting o redirección</h2>
+            <p>Un subdominio añade un nombre delante del dominio común, por ejemplo <code>ana.evento-ejemplo.cat</code>.
+                Puede servir para dos propósitos diferentes:</p>
+            <div class="comparison-grid">
+                <article>
+                    <h3>Asociado a una carpeta</h3>
+                    <p>El subdominio muestra los archivos de una carpeta de vuestro alojamiento:
+                        <code>ana.evento-ejemplo.cat</code> → <code>www/ana/</code>. Esta será la opción principal de la
+                        práctica.</p>
+                </article>
+                <article>
+                    <h3>Redirección</h3>
+                    <p>El visitante llega a una dirección y es enviado a otra URL ya publicada. La web sigue alojada en
+                        el destino y normalmente la dirección del navegador cambia.</p>
+                </article>
+            </div>
+            <p>Son configuraciones distintas: para una redirección de prueba utilizad <strong>otro subdominio
+                    libre</strong>, no el que ya esté asociado a vuestra carpeta. No elijáis «Toda la web», porque
+                afectaría al dominio de los tres compañeros.</p>
+            <details>
+                <summary>Ver capturas de creación y listado de subdominios</summary>
+                <figure class="comparison-figure"><img src="pt23-capturas/crear-subdominio.png"
+                        alt="Formulario para crear un subdominio y asociarlo a una carpeta">
+                    <figcaption>Ejemplo: el nombre daw apunta a la carpeta www/daw. El dominio visible pertenece al
+                        ejemplo de la profesora.</figcaption>
+                </figure>
+                <figure class="comparison-figure"><img src="pt23-capturas/lista-subdominios.png"
+                        alt="Listado de subdominios y carpetas asociadas">
+                    <figcaption>El listado permite comprobar la relación entre dirección y carpeta.</figcaption>
+                </figure>
+            </details>
+            <details>
+                <summary>Ver capturas de redirección</summary>
+                <figure class="comparison-figure"><img src="pt23-capturas/redireccion.png"
+                        alt="Formulario para redirigir un único subdominio a otra URL">
+                    <figcaption>Para probar una redirección, selecciona «Un solo subdominio» e introduce la URL completa
+                        de destino con https://.</figcaption>
+                </figure>
+                <figure class="comparison-figure"><img src="pt23-capturas/lista-redirecciones.png"
+                        alt="Listado con el origen y el destino de una redirección">
+                    <figcaption>El listado muestra qué dirección redirige y cuál es su destino.</figcaption>
+                </figure>
+            </details>
+        </section>
+        <section class="exercise-block">
+            <div class="block-label">Paso 4 · Individual</div>
+            <h2>Crea tu subdominio</h2>
+            <p class="step-intro">Cada integrante tendrá una dirección propia que muestre el contenido de su carpeta.
+            </p>
+            <ol>
+                <li>En <strong>Hosting → Dominios → Subdominios</strong>, escribe un nombre individual libre, en
+                    minúsculas y sin espacios ni acentos.</li>
+                <li>Selecciona tu carpeta individual dentro de la raíz web (por ejemplo, <code>www/ana</code>) y crea el
+                    subdominio.</li>
+                <li>Comprueba en el listado que apunta a tu carpeta. Abre <code>https://ana.evento-ejemplo.cat/</code>
+                    con tus propios datos y verifica que aparece tu web. Si no responde o falla HTTPS, espera a la
+                    activación y consulta; no desactives la seguridad.</li>
+            </ol>
+            <p><strong>Evidencias:</strong> captura de la asociación y de la web abierta con el subdominio, URL final y
+                explicación de la diferencia entre carpeta y subdominio.</p>
+            <p><strong>Ampliación:</strong> crea otro subdominio libre en <strong>Dominios → Redirecciones</strong>,
+                elige «Un solo subdominio» e indica una URL de destino propia y completa con HTTPS. Prueba que redirige
+                y explica la diferencia con el alojamiento. No uses «Toda la web» ni cambies el subdominio de un
+                compañero.</p>
+        </section>
+        <section class="exercise-block">
+            <div class="block-label">Paso 5 · Individual</div>
+            <h2>Crea una cuenta de correo para ti</h2>
+            <p class="step-intro">Cada integrante creará una dirección distinta bajo el dominio compartido, por ejemplo
+                <code>ana@evento-ejemplo.cat</code>. Una cuenta de correo no es una cuenta FTP ni un usuario del panel.
+            </p>
+            <ol>
+                <li>Entrad en <strong>Hosting → Correo</strong> y localizad la creación de cuentas. Comprobad que
+                    vuestro plan permite al menos tres buzones; si no, anotadlo y consultad.</li>
+                <li>Cada persona elige su nombre de cuenta y una contraseña propia y segura; nunca la incluyas en el
+                    documento ni en capturas. No modifiques las cuentas de tus compañeros.</li>
+                <li>Accede al webmail disponible en el panel o a la dirección que indique el proveedor. Envíate un
+                    mensaje de prueba a una dirección que controles y responde para comprobar envío y recepción. Si no
+                    se entrega, revisa spam y anota la incidencia.</li>
+            </ol>
+            <p><strong>Evidencias:</strong> cuenta creada y prueba de envío y recepción sin contraseñas ni datos
+                privados; explica para qué sirve el buzón y en qué se diferencia del subdominio.</p>
+            <details>
+                <summary>Ver ejemplo de creación de cuenta de correo</summary>
+                <figure class="comparison-figure"><img src="pt23-capturas/correo.png"
+                        alt="Panel de creación de cuentas de correo del dominio">
+                    <figcaption>El formulario permite elegir la parte anterior a la arroba y una contraseña. Las cuentas
+                        visibles corresponden a un ejemplo de la profesora.</figcaption>
+                </figure>
+            </details>
+        </section>
+        <section class="theory-block">
+            <h2>Guía visual del explorador</h2>
+            <details>
+                <summary>Ver cómo acceder al explorador y localizar los archivos</summary>
+                <figure class="comparison-figure"><img src="pt23-capturas/cuentas-ftp.png"
+                        alt="Apartado FTP con enlace para abrir el explorador de ficheros">
+                    <figcaption>En FTP, abre el explorador de ficheros del alojamiento.</figcaption>
+                </figure>
+                <figure class="comparison-figure"><img src="pt23-capturas/explorador.png"
+                        alt="Explorador con la carpeta www y los archivos index.html, style.css y script.js">
+                    <figcaption>Ejemplo de archivos en la carpeta publicada; cada integrante trabajará dentro de su
+                        propia subcarpeta.</figcaption>
+                </figure>
+            </details>
+        </section>
+        <section class="delivery-block">
+            <div class="block-label">Entrega individual</div>
+            <h2>Documento de encargo y evidencias</h2>
+            <p>Haz una copia al inicio y complétala con explicaciones breves y capturas propias. No incluyas códigos,
+                contraseñas ni información privada. Aunque el dominio sea compartido, cada persona entrega su documento
+                y su URL.</p><a class="button" href="https://docs.google.com/document/d/1vLlcW3IsYIBwsw6cgPXFxJo82Q1ktcmGoQNVc_wSPOQ/edit?usp=sharing">Copia el documento de
+                evidencias</a>
+        </section>
+        <section class="theory-block">
+            <h2>Antes de terminar</h2>
+            <ul class="checklist">
+                <li>El dominio fue validado antes de registrarlo.</li>
+                <li>Hay tres carpetas y cada persona ha publicado su propia web.</li>
+                <li>La URL individual funciona y los recursos se ven correctamente.</li>
+                <li>Cada integrante ha creado y comprobado su subdominio y su cuenta de correo.</li>
+                <li>El documento explica qué has hecho y muestra las evidencias solicitadas.</li>
+            </ul>
+        </section>
+    </main>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
